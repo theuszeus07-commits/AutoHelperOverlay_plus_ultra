@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoHelper Overlay</string>
+    <string name="accessibility_description">Executa toques automáticos na tela (Anti-AFK e clique no botão x2).</string>
+</resources>
